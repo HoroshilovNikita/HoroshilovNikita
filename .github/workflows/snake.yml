@@ -20,6 +20,22 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
+      - name: Удаление нижней полосы и обрезка пустого места
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          for path in Path("dist").glob("*.svg"):
+              svg = path.read_text(encoding="utf-8")
+              # Удаляем два прямоугольника-индикатора прогресса под календарём.
+              svg = re.sub(r'<rect class="u [^"]+"[^>]*/>', '', svg)
+              # Обрезаем нижнюю пустую область, где находилась полоса.
+              svg = svg.replace('viewBox="-16 -32 880 192"', 'viewBox="-16 -32 880 144"')
+              svg = svg.replace('height="192"', 'height="144"')
+              path.write_text(svg, encoding="utf-8")
+          PY
+
       - name: Публикация SVG в ветку output
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

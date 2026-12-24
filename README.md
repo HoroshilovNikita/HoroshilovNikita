@@ -1,8 +1,5 @@
-# Хорошилов Никита
-
 <p align="center">
-  <img src="https://img.shields.io/badge/1С-Разработка-2F6DB5?style=for-the-badge" alt="1С">
-  <img src="https://img.shields.io/badge/C%23-Programming-68217A?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=100&lines=Хорошилов+Никита;Разработка+на+1С+и+C%23" alt="Хорошилов Никита — разработка на 1С и C#">
 </p>
 
 <picture>

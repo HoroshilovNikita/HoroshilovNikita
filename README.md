@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=400&size=28&duration=1800&pause=900&color=008F11&background=00000000&center=true&vCenter=true&width=850&height=90&cursor=true&cursorStyle=block&cursorColor=008F11&lines=Ghbdtn;%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82" alt="Анимация текста в стиле Матрицы">
+<p>
+  <span style="color:#008F11;font-family:'Share Tech Mono',monospace;font-size:28px;">root@matrix:~# </span><img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=400&size=28&duration=1800&pause=900&color=008F11&background=00000000&vCenter=true&width=420&height=50&center=false&cursor=true&cursorStyle=block&cursorColor=008F11&lines=Ghbdtn;%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82" alt="Ввод сообщений от root в терминале Матрицы">
+</p>
 
 </div>
 

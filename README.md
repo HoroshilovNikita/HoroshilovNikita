@@ -51,7 +51,7 @@ I enjoy learning by building things, investigating how systems behave, and impro
 <div align="center">
 
 [![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
-[![1C](https://img.shields.io/badge/1C-Enterprise- yellow?style=for-the-badge)](https://1c.ru/)
+[![1C](https://img.shields.io/badge/1C-Enterprise-2E8B57?style=for-the-badge)](https://1c.ru/)
 [![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)](https://godotengine.org/)
 [![GDScript](https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godot-engine&logoColor=white)](https://docs.godotengine.org/)
